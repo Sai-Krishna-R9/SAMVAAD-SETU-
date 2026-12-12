@@ -143,8 +143,6 @@ Hospital mode: the hospital pack. The video call stays visible in both modes.
 
 # Technologies 
 
-## 10. Technologies
-
 | Technology | Purpose |
 | :--- | :--- |
 | JavaScript, HTML, CSS | The app and its screens |
