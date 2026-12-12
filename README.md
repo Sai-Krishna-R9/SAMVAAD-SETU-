@@ -177,7 +177,7 @@ public/             voice and speech test pages
 
 # Credits
 
-* **INCLUDE dataset** (Sridhar et al., 2020), IIT Madras and AI4Bharat — *Check its licence before reuse.*
+* **INCLUDE dataset** (Sridhar et al., 2020), IIT Madras and AI4Bharat — 
   [![GitHub Repo](https://img.shields.io/badge/GitHub_Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AI4Bharat/INCLUDE) [![Research Paper](https://img.shields.io/badge/ACM_MM_2020_Paper-0085CA?style=for-the-badge&logo=acm&logoColor=white)](https://doi.org/10.1145/3394171.3413528)
 * **OpenHands** (Selvaraj et al., ACL 2022), AI4Bharat.
   [![GitHub Repo](https://img.shields.io/badge/GitHub_Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AI4Bharat/OpenHands) [![Research Paper](https://img.shields.io/badge/ACL_2022_Paper-ED1C24?style=for-the-badge&logo=academia&logoColor=white)](https://aclanthology.org/2022.acl-long.150/)
